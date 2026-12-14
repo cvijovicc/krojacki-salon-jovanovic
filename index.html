@@ -1,0 +1,292 @@
+<!doctype html>
+<html lang="sr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Krojački salon Jovanović — Novi Sad</title>
+<meta name="description" content="Krojački salon Jovanović, Nova Detelinara, Novi Sad. Šivenje po meri: maturske i svečane haljine, venčanice, korseti, kostimi i prepravke.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --yellow:#f39443; --pink:#c9561b; --pink-d:#9e3d0c; --gold:#dcb36b; --ink:#141414; --paper:#fff; --soft:#fdf0e4; --muted:#5e4f44;
+}
+*{box-sizing:border-box;min-width:0;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{background:var(--paper);color:var(--ink);font:16px/1.6 Manrope,system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+h1,h2,h3{font-family:"DM Serif Display",Georgia,serif;font-weight:400;line-height:1.05}
+.wrap{max-width:1180px;margin:0 auto}
+.band{padding-block:clamp(48px,7vw,96px);padding-inline:max(5vw,16px)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;border-radius:999px;font-weight:800;text-decoration:none;border:2px solid var(--ink)}
+.btn.main{background:var(--ink);color:#fff}
+.btn.main:hover{background:var(--pink);border-color:var(--pink);color:#fff}
+.btn.line:hover{background:var(--ink);color:var(--yellow)}
+:focus-visible{outline:3px solid var(--pink);outline-offset:3px}
+
+/* nav */
+header{position:sticky;top:0;z-index:10;background:var(--ink);color:#fff}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px max(5vw,16px)}
+.logo{font-family:"DM Serif Display",serif;font-size:22px;text-decoration:none;white-space:nowrap}
+.logo i{color:var(--yellow)}
+nav{display:flex;gap:22px;font-weight:600;font-size:15px}
+nav a{text-decoration:none;opacity:.85}nav a:hover{opacity:1;color:var(--yellow)}
+.call{background:var(--yellow);color:var(--ink);padding:8px 16px;border-radius:999px;font-weight:800;text-decoration:none;white-space:nowrap;font-size:15px}
+@media(max-width:820px){nav{display:none}}
+
+/* hero */
+.hero{background:var(--yellow)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(24px,4vw,56px);align-items:center}
+.hero h1{font-size:clamp(44px,7vw,84px)}
+.hero h1 em{color:#fff}
+.hero p.lead{font-size:clamp(17px,2vw,20px);max-width:34ch;margin:20px 0 28px;color:#2b2615}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:12px}
+.facts{display:flex;flex-wrap:wrap;gap:8px 24px;margin-top:32px;font-weight:600;font-size:15px}
+.facts span::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--ink);margin-right:8px;vertical-align:middle}
+.hero svg{width:100%;height:auto;max-height:560px}
+@media(max-width:760px){.hero .wrap{grid-template-columns:1fr}.hero svg{max-height:380px}}
+
+/* services */
+.sec-title{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:16px;margin-bottom:36px}
+.sec-title h2{font-size:clamp(34px,5vw,56px)}
+.sec-title p{max-width:44ch;color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:20px}
+.svc{background:var(--soft);border-radius:20px;padding:28px}
+.svc svg{width:56px;height:56px;margin-bottom:16px}
+.svc h3{font-size:26px;margin-bottom:8px}
+.svc p{color:var(--muted)}
+
+/* process */
+.dark{background:var(--ink);color:#fff}
+.dark .sec-title p{color:#cfc8b8}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:28px;counter-reset:s}
+.step{border-top:2px solid var(--yellow);padding-top:18px}
+.step b{display:block;font-family:"DM Serif Display",serif;font-weight:400;font-size:48px;color:var(--yellow);line-height:1}
+.step h3{font-size:24px;margin:10px 0 6px}
+.step p{color:#cfc8b8}
+
+/* gallery */
+.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,150px),1fr));gap:12px}
+.gal figure{border-radius:18px;overflow:hidden;aspect-ratio:3/4;position:relative;display:grid;place-items:center}
+.gal svg{width:70%;height:auto}
+.gal figcaption{position:absolute;left:12px;bottom:10px;right:12px;font-weight:600;font-size:14px;background:rgba(255,255,255,.88);border-radius:10px;padding:4px 10px;color:var(--ink)}
+.note{margin-top:14px;font-size:13px;color:var(--muted)}
+
+/* contact */
+.contact{background:var(--pink);color:#fff}
+.contact .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:clamp(28px,5vw,64px)}
+.contact h2{font-size:clamp(38px,6vw,64px);margin-bottom:16px}
+.contact .phone{display:inline-block;font-family:"DM Serif Display",serif;font-size:clamp(34px,5vw,48px);text-decoration:none;color:#fff;margin:8px 0 20px}
+.contact .btn{border-color:#fff;color:#fff}
+.contact .btn.main{background:var(--ink);border-color:var(--ink);color:#fff}
+.card{background:#fff;color:var(--ink);border-radius:22px;padding:28px}
+.card h3{font-size:28px;margin-bottom:14px}
+.hours div{display:flex;justify-content:space-between;gap:12px;padding:12px 0;border-bottom:1px solid #eee}
+.hours div:last-child{border:0}
+.hours span:last-child{font-weight:800;text-align:right}
+.hours .today{color:var(--pink-d)}
+.addr{margin-top:20px;padding-top:18px;border-top:2px solid var(--ink)}
+.addr strong{display:block;font-size:18px}
+.addr a{font-weight:800;color:var(--pink-d)}
+.map{margin-top:18px;border-radius:16px;overflow:hidden;aspect-ratio:4/3;background:#eee}
+.map iframe{width:100%;height:100%;border:0;display:block}
+footer{padding:28px max(5vw,16px);background:var(--ink);color:#bdb6a6;font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a class="logo" href="#top">Salon <i>Jovanović</i></a>
+    <nav>
+      <a href="#usluge">Usluge</a>
+      <a href="#kako">Kako radimo</a>
+      <a href="#radovi">Radovi</a>
+      <a href="#kontakt">Kontakt</a>
+    </nav>
+    <a class="call" href="tel:+381691694033">069/169-4033</a>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero band">
+  <div class="wrap">
+    <div>
+      <h1>Haljina tačno<br>po <em>vašoj</em> meri.</h1>
+      <p class="lead">Krojački salon „Jovanović" na Novoj Detelinari. Maturske i svečane haljine, korseti, venčanice i kostimi, sašiveni od ideje do poslednjeg boda.</p>
+      <div class="ctas">
+        <a class="btn main" href="tel:+381691694033">Zakažite meru</a>
+        <a class="btn line" href="#radovi">Pogledajte radove</a>
+      </div>
+      <div class="facts">
+        <span>Šivenje po meri</span>
+        <span>Unikatni modeli</span>
+        <span>Prepravke</span>
+        <span>4,7 ★ na Google-u (48 ocena)</span>
+      </div>
+    </div>
+    <!-- dress form illustration -->
+    <svg viewBox="0 0 400 480" role="img" aria-label="Krojačka lutka sa ružičastim korsetom">
+      <defs>
+        <linearGradient id="satin" x1="0" x2="1">
+          <stop offset="0" stop-color="#9e3d0c"/><stop offset=".45" stop-color="#ffb066"/><stop offset="1" stop-color="#9e3d0c"/>
+        </linearGradient>
+        <linearGradient id="form" x1="0" x2="1">
+          <stop offset="0" stop-color="#2a2a2a"/><stop offset=".5" stop-color="#4a4a4a"/><stop offset="1" stop-color="#1b1b1b"/>
+        </linearGradient>
+      </defs>
+      <ellipse cx="200" cy="462" rx="110" ry="12" fill="#c9762c"/>
+      <!-- stand -->
+      <rect x="194" y="330" width="12" height="120" fill="#1b1b1b"/>
+      <path d="M150 455 L200 430 L250 455" stroke="#1b1b1b" stroke-width="10" fill="none" stroke-linecap="round"/>
+      <!-- neck cap -->
+      <rect x="182" y="40" width="36" height="20" rx="6" fill="#1b1b1b"/>
+      <path d="M186 58 Q200 70 214 58 L218 84 Q200 92 182 84Z" fill="url(#form)"/>
+      <!-- torso -->
+      <path d="M120 96 Q200 74 280 96 Q300 150 284 200 Q268 236 272 270 Q282 310 262 340 L138 340 Q118 310 128 270 Q132 236 116 200 Q100 150 120 96Z" fill="url(#form)"/>
+      <!-- corset -->
+      <path d="M118 178 Q160 160 200 186 Q240 160 282 178 Q270 222 272 262 Q278 300 266 330 L134 330 Q122 300 128 262 Q130 222 118 178Z" fill="url(#satin)"/>
+      <path d="M200 186 L200 330" stroke="#6e2a06" stroke-width="2"/>
+      <path d="M160 172 Q166 250 158 330 M240 172 Q234 250 242 330" stroke="#6e2a06" stroke-width="1.5" fill="none" opacity=".7"/>
+      <path d="M120 180 Q160 162 200 188 Q240 162 280 180" stroke="#ffe3c4" stroke-width="3" fill="none" opacity=".8"/>
+      <!-- tape measure -->
+      <path d="M96 120 Q150 150 200 140 Q262 128 300 170 Q318 196 304 232" stroke="#dcb36b" stroke-width="12" fill="none" stroke-linecap="round"/>
+      <path d="M96 120 Q150 150 200 140 Q262 128 300 170 Q318 196 304 232" stroke="#141414" stroke-width="12" stroke-dasharray="1.5 8" fill="none"/>
+      <!-- scissors -->
+      <g transform="translate(300 340) rotate(-25)">
+        <circle cx="0" cy="0" r="14" fill="none" stroke="#141414" stroke-width="6"/>
+        <circle cx="34" cy="6" r="14" fill="none" stroke="#141414" stroke-width="6"/>
+        <path d="M10 -8 L70 -60 M26 -6 L74 -54" stroke="#9aa0a6" stroke-width="7" stroke-linecap="round"/>
+      </g>
+      <!-- pins -->
+      <g fill="#141414"><circle cx="70" cy="300" r="7"/><circle cx="88" cy="318" r="7"/><circle cx="62" cy="330" r="7"/></g>
+      <g stroke="#555" stroke-width="2"><path d="M70 300 l-14 -18"/><path d="M88 318 l16 -16"/><path d="M62 330 l-18 6"/></g>
+    </svg>
+  </div>
+</section>
+
+<section class="band" id="usluge">
+  <div class="wrap">
+    <div class="sec-title">
+      <h2>Šta šijemo</h2>
+      <p>Svaki komad nastaje za jednu osobu i jednu priliku. Donesite ideju, sliku ili samo želju.</p>
+    </div>
+    <div class="grid" id="svc"></div>
+  </div>
+</section>
+
+<section class="band dark" id="kako">
+  <div class="wrap">
+    <div class="sec-title">
+      <h2>Od ideje do haljine</h2>
+      <p>Jednostavno, uz vas u svakom koraku.</p>
+    </div>
+    <div class="steps" id="steps"></div>
+  </div>
+</section>
+
+<section class="band" id="radovi">
+  <div class="wrap">
+    <div class="sec-title">
+      <h2>Iz salona</h2>
+      <p>Neki od modela sašivenih u našem salonu. Više radova na Instagramu.</p>
+    </div>
+    <div class="gal" id="gal"></div>
+    <p class="note">Ilustracije su privremene, ovde idu fotografije radova iz salona.</p>
+    <p style="margin-top:22px"><a class="btn line" href="https://www.instagram.com/krojacki_salon_jovanovic/">Instagram @krojacki_salon_jovanovic</a></p>
+  </div>
+</section>
+
+<section class="band contact" id="kontakt">
+  <div class="wrap">
+    <div>
+      <h2>Zakažite meru</h2>
+      <p>Pozovite ili pošaljite poruku, dogovorićemo termin za konsultaciju i uzimanje mera.</p>
+      <a class="phone" href="tel:+381691694033">069/169-4033</a>
+      <div style="display:flex;flex-wrap:wrap;gap:12px">
+        <a class="btn main" href="tel:+381691694033">Pozovite</a>
+        <a class="btn" href="https://www.instagram.com/krojacki_salon_jovanovic/">Poruka na Instagramu</a>
+      </div>
+    </div>
+    <div class="card">
+      <h3>Radno vreme</h3>
+      <div class="hours" id="hours"></div>
+      <div class="addr">
+        <strong>Janka Čmelika 35</strong>
+        Nova Detelinara, Novi Sad<br>
+        <a href="https://www.google.com/maps/search/?api=1&query=Janka+%C4%8Cmelika+35+Novi+Sad">Otvori u mapama</a>
+      </div>
+      <div class="map">
+        <iframe title="Mapa: Janka Čmelika 35, Novi Sad" src="https://maps.google.com/maps?q=Krojacki+salon+Jovanovic,+Janka+%C4%8Cmelika+35,+Novi+Sad&z=16&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© <span id="yr"></span> Krojački salon „Jovanović" · Ljiljana Jovanović Pavićević</span>
+    <span>Janka Čmelika 35, Novi Sad · 069/169-4033</span>
+  </div>
+</footer>
+
+<script>
+{
+const ic={
+  dress:'<path d="M20 6h16l-3 12 9 32H14l9-32z" fill="#e07a2c"/><path d="M23 6l5 6 5-6" stroke="#141414" stroke-width="2" fill="none"/>',
+  ring:'<circle cx="28" cy="34" r="14" fill="none" stroke="#141414" stroke-width="4"/><path d="M22 14l6-8 6 8-6 6z" fill="#e07a2c"/>',
+  corset:'<path d="M12 14q16-6 32 0l-3 34H15z" fill="#e07a2c"/><path d="M28 12v36M24 20l8 4M32 20l-8 4M24 30l8 4M32 30l-8 4" stroke="#141414" stroke-width="2"/>',
+  star:'<path d="M28 6l6 14 15 1-11 10 4 15-14-8-14 8 4-15L7 21l15-1z" fill="#dcb36b" stroke="#141414" stroke-width="2"/>',
+  needle:'<path d="M10 46L46 10" stroke="#141414" stroke-width="4" stroke-linecap="round"/><ellipse cx="43" cy="13" rx="2" ry="4" transform="rotate(45 43 13)" fill="#fff5d1"/><path d="M43 13q-20 10-30 30" stroke="#e07a2c" stroke-width="2" fill="none"/>',
+  jump:'<path d="M18 8h20l2 16-4 24h-6l-2-20-2 20h-6l-4-24z" fill="#e07a2c"/><path d="M18 22h20" stroke="#141414" stroke-width="3"/>'
+};
+const svc=[
+  ['dress','Maturske i svečane haljine','Duge, kratke, satenske ili sa šljokicama, krojene da savršeno leže.'],
+  ['ring','Venčanice i haljine za venčanje','Za mladu, kumu i goste, po vašoj zamisli.'],
+  ['corset','Korseti i topići','Unikatni korseti sa čipkom ili satenom, uz pertlanje i po meri.'],
+  ['jump','Kompleti i kombinezoni','Elegantni kompleti za posao, proslave i posebne prilike.'],
+  ['star','Kostimi','Dečiji maskenbal kostimi i kostimi za plesne i mažoret nastupe.'],
+  ['needle','Prepravke i popravke','Skraćivanje, sužavanje, zamena rajsferšlusa i druge sitne popravke.']
+];
+document.getElementById('svc').innerHTML=svc.map(([i,t,d])=>`<article class="svc"><svg viewBox="0 0 56 56" aria-hidden="true">${ic[i]}</svg><h3>${t}</h3><p>${d}</p></article>`).join('');
+
+const steps=[
+  ['Dogovor i ideja','Pozovite nas i donesite sliku ili opis modela koji želite.'],
+  ['Mere i tkanina','Uzimamo mere i zajedno biramo materijal i boju.'],
+  ['Probe','Isprobavate haljinu tokom izrade, dorađujemo do savršenstva.'],
+  ['Preuzimanje','Haljina je gotova na vreme, spremna za vaš dan.']
+];
+document.getElementById('steps').innerHTML=steps.map(([t,d],i)=>`<div class="step"><b>${i+1}</b><h3>${t}</h3><p>${d}</p></div>`).join('');
+
+/* gallery: simple dress silhouettes in colours from the salon's work */
+const dress=(c,long,slit)=>`<svg viewBox="0 0 100 160" aria-hidden="true">
+<path d="M38 8 L42 30 Q50 34 58 30 L62 8" stroke="${c}" stroke-width="3" fill="none"/>
+<path d="M34 30 Q50 24 66 30 L64 60 Q60 66 62 70 L${long?84:74} ${long?152:112} L${long?16:26} ${long?152:112} L38 70 Q40 66 36 60Z" fill="${c}"/>
+<path d="M36 60 Q50 66 64 60" stroke="rgba(0,0,0,.25)" stroke-width="2" fill="none"/>
+<path d="M44 34 Q46 90 ${long?34:38} ${long?150:110}" stroke="rgba(255,255,255,.35)" stroke-width="4" fill="none"/>
+${slit?`<path d="M62 90 L${long?70:66} ${long?152:112}" stroke="rgba(0,0,0,.35)" stroke-width="2"/>`:''}
+</svg>`;
+const gal=[
+  ['#3fb7a6','#e6f6f3','Satenska haljina',0,0],
+  ['#f2a7c3','#fff0f5','Maturska haljina',1,0],
+  ['#ffffff','#2b2b2b','Bela sa šlicem',1,1],
+  ['#141414','#f39443','Crna svečana',1,0],
+  ['#0f6b4f','#e3f2ea','Zelena satenska',1,1],
+  ['#d81b72','#ffe3ef','Ciklama haljina',1,1],
+  ['#1f4fbf','#e4ebfb','Plava koktel',0,0],
+  ['#e8d21a','#2b2b2b','Žuta svečana',1,1]
+];
+document.getElementById('gal').innerHTML=gal.map(([c,bg,t,l,s])=>`<figure style="background:${bg}">${dress(c,l,s)}<figcaption>${t}</figcaption></figure>`).join('');
+
+/* hours with today highlighted */
+const hrs=[['Ponedeljak – petak','09–13h i 16–19h',[1,2,3,4,5]],['Subota','09–12h',[6]],['Nedelja','Zatvoreno',[0]]];
+const d=new Date().getDay();
+document.getElementById('hours').innerHTML=hrs.map(([a,b,days])=>`<div class="${days.includes(d)?'today':''}"><span>${a}</span><span>${b}</span></div>`).join('');
+document.getElementById('yr').textContent=new Date().getFullYear();
+}
+</script>
+</body>
+</html>
