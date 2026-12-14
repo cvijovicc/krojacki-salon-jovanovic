@@ -93,6 +93,18 @@ nav a{text-decoration:none;opacity:.85}nav a:hover{opacity:1;color:var(--yellow)
 footer{padding:28px max(5vw,16px);background:var(--ink);color:#bdb6a6;font-size:14px}
 footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* textures */
+:root{--noise:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .16 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");--waves:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='28'%3E%3Cpath d='M0 14 Q35 2 70 14 T140 14' fill='none' stroke='%23fff' stroke-opacity='.16' stroke-width='2'/%3E%3C/svg%3E")}
+body{background:var(--noise),repeating-linear-gradient(0deg,rgba(120,80,40,.025) 0 1px,transparent 1px 4px),repeating-linear-gradient(90deg,rgba(120,80,40,.025) 0 1px,transparent 1px 4px),#fffaf4}
+header{background:var(--noise),#141414}
+.hero{background:var(--noise),radial-gradient(ellipse 60% 70% at 72% 45%,rgba(255,236,200,.6),transparent 70%),var(--waves),linear-gradient(165deg,#f7a861 0%,#f39443 45%,#dc7429 100%)}
+.svc{background:var(--noise),repeating-linear-gradient(45deg,rgba(150,90,40,.05) 0 1px,transparent 1px 5px),repeating-linear-gradient(-45deg,rgba(150,90,40,.05) 0 1px,transparent 1px 5px),var(--soft);box-shadow:0 1px 0 rgba(0,0,0,.04),0 10px 24px -16px rgba(120,60,20,.35)}
+.dark{background:var(--noise),repeating-linear-gradient(45deg,rgba(255,255,255,.025) 0 2px,transparent 2px 7px),radial-gradient(ellipse at 20% 0%,#2a221c,transparent 60%),#141414}
+.gal figure{background-image:var(--noise),radial-gradient(circle at 50% 28%,rgba(255,255,255,.55),transparent 62%)!important;box-shadow:0 12px 26px -18px rgba(0,0,0,.45)}
+.contact{background:var(--noise),var(--waves),radial-gradient(ellipse at 85% 20%,rgba(255,190,120,.35),transparent 60%),linear-gradient(160deg,#d4611f,#b14a12)}
+.card{background:var(--noise),#fff;box-shadow:0 20px 40px -24px rgba(0,0,0,.5)}
+footer{background:var(--noise),#0f0d0b}
 </style>
 </head>
 <body>
